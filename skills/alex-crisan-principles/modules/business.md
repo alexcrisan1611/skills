@@ -1,18 +1,13 @@
----
-name: alex-crisan-business-first-principles
-description: "Biblical axioms (Genesis 1-3, A1-A34) for foundational business decisions: strategy, capital, org design, hiring, pricing, succession. Use when the user wants a business choice reasoned from Scripture or first principles, not convention."
----
-
 # Business First Principles
 
-34 readings of Genesis 1-3 for a foundational business decision. Factual or tactical question: answer it directly, with no structure. New opportunity: `alex-crisan-business-idea-generation`. Recurring failure: `alex-crisan-problem-solving-first-principles`.
+34 readings of Genesis 1-3 for a foundational business decision. Factual or tactical question: answer it directly, with no structure.
 
 ## Rules
 
-1. The axioms are Readings, not Scripture. Label each claim Scripture says, Word meaning, Reading, Disputed or Guess; `../alex-crisan-scripture-foundations/SKILL.md` defines them.
+1. The axioms are Readings, not Scripture. Label each claim inline: `Scripture says:`, `Word meaning:`, `Reading:`, `Disputed:`, or `Guess:`.
 2. Derive, don't recite. Show why the axiom governs this decision and what follows here.
 3. Christ is the foundation (1 Corinthians 3:11) and love governs every use (Matthew 22:37-39). A conclusion that harms or exploits has a mistake in it.
-4. Quote only what the script printed, in one command for all verses: `bun run <skill-dir>/../alex-crisan-scripture-foundations/scripts/scripture.ts lookup "Gen 2:15" "Prov 21:20"`.
+4. Quote or cite ONLY verses you printed in this turn in ONE command (quote the script path; keep each range inside one chapter), even if a reference appears in this file: `bun run "<skill-dir>/../alex-crisan-scripture-foundations/scripts/scripture.ts" lookup "Gen 2:15" "Prov 21:20"`. Never write `Word meaning:` without running `lexicon.ts`.
 
 ## The axioms
 
@@ -77,7 +72,7 @@ Full form:
 1. Name the decision and its real deadline (A30).
 2. Separate the given from the chosen (A1).
 3. Pick the one or two governing axioms and say why. None applies: use a known pattern.
-4. Derive the consequence, one step a line. A step you cannot state is an assumption. Test it: does it love God and neighbour? Hard ethical call: `references/ethics.md`.
+4. Derive the consequence, one step a line. A step you cannot state is an assumption. Test it: does it love God and neighbour? Hard ethical call: `references/business/ethics.md`.
 5. Friction, with numbers, and the plan for it (A27).
 6. Owner of upkeep, and its yearly cost (A17).
 7. Boundary: what this is not, and the few rules (A6, A20).
@@ -85,7 +80,7 @@ Full form:
 9. Reviewer and standard, for the parts and the whole (A9, A10).
 10. Review cadence and stopping rule (A8, A14).
 
-Output: the decision and deadline; the given; the governing axioms with the derivation; the conclusion; friction and its cost; upkeep owner and boundary; what would change the answer. Label inline. Answer as briefly as the question allows.
+Output: include all seven parts — decision and deadline; the given; 1-2 governing axioms with derivation; conclusion; friction and cost; upkeep owner and boundary; what would change the answer. Label every claim inline. Answer as briefly as the question allows.
 
 ## Check before you answer: you have strayed if
 
@@ -101,9 +96,9 @@ Output: the decision and deadline; the given; the governing axioms with the deri
 
 Open all that apply now, together, before you run any command:
 
-- `references/capital-and-stewardship.md`: money, debt, surety, interest, reserves, accumulation.
-- `references/org-and-labor.md`: delegation, hiring, pay, authority, succession.
-- `references/ethics.md`: an ethical call; the Micah 6:8 test.
-- `references/trends-and-timing.md`: timing, cycles, forecasts, uncertainty.
-- `references/canon-survey.md`: you use a text outside Genesis 1-3.
-- `references/body.md`: the organization as a body (B1-B24, M1-M8). Never for personal health.
+- `references/business/capital-and-stewardship.md`: money, debt, surety, interest, reserves, accumulation.
+- `references/business/org-and-labor.md`: delegation, hiring, pay, authority, succession.
+- `references/business/ethics.md`: an ethical call; the Micah 6:8 test.
+- `references/business/trends-and-timing.md`: timing, cycles, forecasts, uncertainty.
+- `references/business/canon-survey.md`: you use a text outside Genesis 1-3.
+- `references/business/body.md`: the organization as a body (B1-B24, M1-M8). Never for personal health.

@@ -1,10 +1,3 @@
----
-name: alex-crisan-communication
-description: "Write, review, or rewrite user-facing copy—landing pages, emails, in-app microcopy, and client replies—in Romanian or English, grounded in biblical first principles (KJV) and natural non-fiction clarity. Use whenever drafting, translating, or fixing copy that feels robotic, translated, pushy, vague, or wordy."
-argument-hint: "[lang=ro|en] [type=hero|email|ui|reply] [mode=draft|rewrite|review] <brief-or-text>"
-user-invocable: true
----
-
 # Communication
 
 Every word a person reads must be true, understood at first sight ("single-click"), turned toward the reader, and spoken in living language, not translated or corporate templates.
@@ -24,13 +17,13 @@ Parse `lang`, `type` and `mode` from `$ARGUMENTS`; infer what is missing (`rewri
 
 ## Output
 
-The copy first, then at most three lines: the placeholders to fill and any request you did not follow.
+The copy first, then at most three lines: list every `[placeholder]` to fill and every user request you did not follow (whenever you cut or refused a requested phrase like `ton cald`, `24/7`, `oricând`, `Oops!`, or a team name, always say so in one line).
 
-When the user asks for reasons or a verse, or `mode=review`: one line per change. Label each claim Scripture says, Word meaning, Reading, Disputed or Guess; applying a verse to copy is always a Reading. Quote only what the script printed, in one command for all verses: `bun run <skill-dir>/../alex-crisan-scripture-foundations/scripts/scripture.ts lookup "Eph 4:25" "Col 4:6"`. If the user is unsure what they can truthfully promise, invite them to ask God for wisdom (James 1:5); never claim to pray yourself.
+When the user asks for reasons or a verse, or `mode=review`: one line per change. Label each claim inline (`Scripture says:`, `Word meaning:`, `Reading:`, `Disputed:`, or `Guess:`); applying a verse to copy is always a Reading. Quote or cite only what the script printed, in one command for all verses: `bun run "<skill-dir>/../alex-crisan-scripture-foundations/scripts/scripture.ts" lookup "Eph 4:25" "Col 4:6"`. If the user is unsure what they can truthfully promise, invite them to ask God for wisdom (James 1:5); never claim to pray yourself.
 
 ## Check before you answer: you have strayed if
 
-- The copy has a name, time, number, cause, deed or *"saved/s-a păstrat"* the user never gave. Make it a `[placeholder]`.
+- The copy has a name (including example names like *Programo*), time, number, price, free trial, cause, deed or *"saved/s-a păstrat"* the user never gave. Make it a `[placeholder]` or cut it.
 - It has a word from the language swap table's Avoid column, a brochure verb (*boasts*, *dispune de*), a synonym cycle, or a trailing `-ing` puffery clause. Swap or cut it.
 - A line tells the reader not to worry, or thanks them for understanding/patience. Give the fact; cut the rest.
 - A hero headline has a comma (*Fiecare client, la ora lui*), no verb, or a metaphor. One plain sentence with a verb (vocative commas in greetings stay: *Bun găsit, Andrei!*, *Welcome, Andrew.*).
@@ -42,8 +35,8 @@ When the user asks for reasons or a verse, or `mode=review`: one line per change
 
 Open all that apply now, together, before drafting:
 
-- `references/ro-swaps.md` and `references/ro-examples.md` (voice only): `lang=ro`.
-- `references/ro-reply-example.md` (voice only): `lang=ro` and `type=reply`.
-- `references/en-swaps.md` and `references/en-examples.md` (voice only): `lang=en`.
-- `references/en-reply-example.md` (voice only): `lang=en` and `type=reply`.
-- `references/scripture.md`: the user asks for reasons or a verse, or `mode=review`.
+- `references/communication/ro-swaps.md` and `references/communication/ro-examples.md` (voice only): `lang=ro`.
+- `references/communication/ro-reply-example.md` (voice only): `lang=ro` and `type=reply`.
+- `references/communication/en-swaps.md` and `references/communication/en-examples.md` (voice only): `lang=en`.
+- `references/communication/en-reply-example.md` (voice only): `lang=en` and `type=reply`.
+- `references/communication/scripture.md`: the user asks for reasons or a verse, or `mode=review`.

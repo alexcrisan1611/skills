@@ -1,13 +1,13 @@
 ---
 name: alex-crisan-business-idea-generation
-description: "Find and test business opportunities with a 7-step change-to-test procedure grounded in alex-crisan-business-first-principles. Use when the user asks for business ideas, a niche or gap, or whether an idea is any good."
+description: "Find and test business opportunities with a 7-step change-to-test procedure grounded in alex-crisan-principles. Use when the user asks for business ideas, a niche or gap, or whether an idea is any good."
 ---
 
 # Business Idea Generation
 
 An opportunity is a change in the world that makes some work newly worth doing. Scripture gives cases, not a method for market research: this procedure is a synthesis, and every business use of a text is a Reading. Say "this suggests".
 
-Not for capital, hiring or org design (`alex-crisan-business-first-principles`), and not for choosing tools.
+Not for capital, hiring or org design (`alex-crisan-principles`), and not for choosing tools.
 
 ## Procedure
 
