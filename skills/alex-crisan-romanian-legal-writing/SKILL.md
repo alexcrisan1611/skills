@@ -48,12 +48,15 @@ Pin `id_act` and label every portal quote `"consolidated version as of <date>, u
 - The text contains *„ca atare”*, *daune incidentale/consecvente*, *fără garanții implicite*, acceptance by use, pre-dispute B2C court choice, or cedilla `ş`/`ţ`. Replace with lawful Romanian equivalents.
 - A privacy notice lists legal bases globally, omits the named legitimate interest, uses *temei legal*, bundles consent into T&C, or omits the 1-month GDPR art. 12(3) deadline. Fix each item.
 - You complied with a user request for an unenforceable or abusive clause, or omitted the one-line non-legal-advice limit. Hold the rule and state it plainly.
+- A B2B draft has an adjustable amount with no default, an approval with no deemed answer, an "agree by e-mail" rule the modification clause forbids, a client-dependent date with no condition, or a payment trigger that fails when nothing was agreed. Fix each (see `b2b-framework-lessons.md`).
+- A draft sent for discussion still has internal notes, a product or vendor name the owner did not fix, or chat-register words. Clean it.
 
 ## Read when
 
 Open all that apply now, together, before drafting:
 
 - `references/terms-of-art.md`: every contract, T&C, addendum, or notice.
+- `references/b2b-framework-lessons.md`: every B2B contract, framework contract, annex, or review of an outside review.
 - `references/us-calques-and-b2c.md`: any B2C contract, online T&C, SaaS/app terms, or rewrite from English.
 - `references/court-tested-patterns.md`: drafting or defending clauses on termination, penalties, force majeure, liability, or disputes.
 - `references/privacy-gdpr.md`: any privacy notice, DPA, or GDPR clause.
